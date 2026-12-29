@@ -2,12 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://maps.googleapis.com https://maps.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' https://upload.wikimedia.org; connect-src 'self' https://en.wikipedia.org https://maps.mail.ru https://overpass-api.de https://overpass.private.coffee https://nominatim.openstreetmap.org https://maps.googleapis.com https://places.googleapis.com; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://maps.googleapis.com https://maps.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' https://upload.wikimedia.org; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://en.wikipedia.org https://maps.mail.ru https://overpass-api.de https://overpass.private.coffee https://nominatim.openstreetmap.org https://maps.googleapis.com https://places.googleapis.com; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#ff7a1a">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blogs · SKM Group</title>
+<title>Motorcycle Travel Blog: Routes &amp; Riding Tips | SKM Group</title>
 <meta name="description" content="SKM Group blog: route guides, riding tips and stories from Kashmir to Kanniyakumari.">
+<link rel="canonical" href="https://www.skmgroup.in/blogs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SKM Group">
+<meta property="og:title" content="Motorcycle Travel Blog: Routes &amp; Riding Tips | SKM Group">
+<meta property="og:description" content="SKM Group blog: route guides, riding tips and stories from Kashmir to Kanniyakumari.">
+<meta property="og:url" content="https://www.skmgroup.in/blogs/">
+<meta property="og:image" content="https://www.skmgroup.in/assets/hero-himalaya.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/assets/skm-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -50,6 +58,7 @@
   .note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--saffron);border-radius:10px;padding:14px 16px;color:#3a4463;font-size:15px;margin:22px 0}
 
 </style>
+<script src="/assets/analytics.js" defer></script>
 </head>
 <body>
 
@@ -212,7 +221,7 @@ const sorted=[...POSTS].sort((a,b)=>b.date.localeCompare(a.date));
 let filter='All';
 
 function list(){
-  document.title='Blogs · SKM Group';
+  document.title='Motorcycle Travel Blog: Routes & Riding Tips | SKM Group';
   const tags=['All',...new Set(POSTS.flatMap(p=>p.tags))];
   const shown=sorted.filter(p=>filter==='All'||p.tags.includes(filter));
   app.innerHTML=`<div class="eyebrow">Stories from the road</div><h1>Blogs</h1>
