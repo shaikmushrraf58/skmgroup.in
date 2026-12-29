@@ -163,7 +163,7 @@
 <div id="printout"></div>
 <div class="toast" id="toast"></div>
 
-<footer>© <span id="yr"></span> SKM GROUP · skmgroup.dpdns.org · Map: <a href="https://github.com/VictorCazanave/svg-maps" target="_blank" rel="noopener">@svg-maps/india</a> (CC BY 4.0) · Place locations: Wikipedia</footer>
+<footer>© <span id="yr"></span> SKM GROUP · skmgroup.in · Map: <a href="https://github.com/VictorCazanave/svg-maps" target="_blank" rel="noopener">@svg-maps/india</a> (CC BY 4.0) · Place locations: Wikipedia</footer>
 
 <script src="/assets/places.js?v=20261223"></script>
 <script>
@@ -393,7 +393,7 @@
       L.push(`${i + 1}. ${s.name}${s.st ? ' — ' + stateName(s.st) : ''}${i ? `   (~${S.legs[i - 1]} km from previous)` : '   (start)'}`);
       L.push(`   ${s.lat.toFixed(4)}, ${s.lon.toFixed(4)}  https://www.google.com/maps/search/?api=1&query=${s.lat},${s.lon}`);
     });
-    L.push('', 'Route in Google Maps: ' + gmapsUrl(), '', 'Distances are estimates. Check roads and weather before you ride.', 'Planned on skmgroup.dpdns.org');
+    L.push('', 'Route in Google Maps: ' + gmapsUrl(), '', 'Distances are estimates. Check roads and weather before you ride.', 'Planned on skmgroup.in');
     download(L.join('\n'), 'txt', 'text/plain;charset=utf-8');
   };
   $('dlGpx').onclick = () => {
@@ -410,7 +410,7 @@
       ${mapSvg}
       <table><tr><th>#</th><th>Stop</th><th>State</th><th>From previous</th><th>Location</th></tr>
       ${trip.stops.map((s, i) => `<tr><td>${i + 1}</td><td>${esc(s.name)}</td><td>${esc(stateName(s.st))}</td><td>${i ? '~' + S.legs[i - 1] + ' km' : 'Start'}</td><td>${s.lat.toFixed(3)}, ${s.lon.toFixed(3)}</td></tr>`).join('')}</table>
-      <p style="font-size:11px;color:#666;margin-top:10px">Distances are estimates. Check roads and weather before you ride. Planned on skmgroup.dpdns.org</p>`;
+      <p style="font-size:11px;color:#666;margin-top:10px">Distances are estimates. Check roads and weather before you ride. Planned on skmgroup.in</p>`;
     const t = document.title; document.title = fileName('pdf').replace(/\.pdf$/, '');
     toast('Choose "Save as PDF" in the print window');
     setTimeout(() => { window.print(); document.title = t; }, 300);

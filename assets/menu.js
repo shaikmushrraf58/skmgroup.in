@@ -61,7 +61,7 @@
           var on = l[0].indexOf('#') < 0 && path === l[0];
           return '<a href="' + l[0] + '"' + (on ? ' class="on" aria-current="page"' : '') + '><strong>' + l[1] + '</strong><small>' + l[2] + '</small></a>';
         }).join('')
-      + '<div class="sm-foot">skmgroup.dpdns.org</div>';
+      + '<div class="sm-foot">skmgroup.in</div>';
     drawer.querySelector('.sm-x').addEventListener('click', function () { set(false); btn.focus(); });
   }
   /* the footer: every page in the menu, grouped. A page not named here goes under Explore. */
@@ -72,7 +72,7 @@
     note = document.createElement('div');
     var own = foot.querySelector('details');
     if (own) { note.className = 'legal-note'; note.appendChild(own); }
-    else note.innerHTML = foot.innerHTML.replace(/^\s*©[\s\S]*?skmgroup\.dpdns\.org(\s*·\s*)?/, '');
+    else note.innerHTML = foot.innerHTML.replace(/^\s*©[\s\S]*?skmgroup\.in(\s*·\s*)?/, '');
     foot.className = 'ft';
   }
   function footer(list) {

@@ -48,7 +48,7 @@ async function main() {
   try { old = JSON.parse(await readFile(FILE, 'utf8')); } catch {}
   let states;
   try {
-    const res = await fetch(SOURCE, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; SKM-GROUP-price-bot; +https://www.skmgroup.dpdns.org)', 'accept-language': 'en-IN,en' } });
+    const res = await fetch(SOURCE, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; SKM-GROUP-price-bot; +https://www.skmgroup.in)', 'accept-language': 'en-IN,en' } });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     states = parse(await res.text());
   } catch (e) {
