@@ -86,7 +86,7 @@
     foot.innerHTML = '<div class="ft-in"><div class="ft-top"><div class="ft-id"><a href="/" aria-label="SKM GROUP: home"><img src="/assets/skm-logo.webp" alt="SKM GROUP, Riders Kaa Paradise" width="1200" height="670" loading="lazy"></a><p>Exploring every corner of India on two wheels.</p></div>'
       + col('Explore', list.filter(function (l) { return PLAN.concat(US).indexOf(l[0]) < 0; })) + col('Plan your ride', pick(PLAN)) + col('SKM GROUP', pick(US).concat(social))
       + '<div class="ft-sos"><h2>Help on the road</h2><a href="tel:112"><b>112</b><small>Any emergency, all India</small></a><a href="tel:1033"><b>1033</b><small>National Highway helpline, 24 hours</small></a></div></div>'
-      + '<div class="ft-end"><span>© ' + new Date().getFullYear() + ' SKM GROUP. All rights reserved.</span><a class="ft-up" href="#">Back to top</a></div></div>';
+      + '<div class="ft-end"><span>© ' + new Date().getFullYear() + ' SKM GROUP. All rights reserved. · <a href="/privacy/">Privacy</a></span><a class="ft-up" href="#">Back to top</a></div></div>';
     if (note.innerHTML.trim()) foot.querySelector('.ft-end').insertBefore(note, foot.querySelector('.ft-up'));
     foot.querySelector('.ft-up').addEventListener('click', function (e) { e.preventDefault(); window.scrollTo(0, 0); });
   }
