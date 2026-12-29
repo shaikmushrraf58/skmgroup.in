@@ -1,14 +1,13 @@
-/* Google Analytics. Paste the measurement ID (G-XXXXXXXXXX) between the quotes.
-   While it is empty, nothing is loaded or tracked. */
+/* Google Tag Manager for www.skmgroup.in. Loaded on every page.
+   Google Analytics itself is set up inside the container at tagmanager.google.com. */
 (function () {
-  var id = '';
-  if (!id) return;
+  var id = 'GTM-NW45S885';
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { dataLayer.push(arguments); };
   gtag('js', new Date());
-  gtag('config', id);
+  dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
   var s = document.createElement('script');
   s.async = true;
-  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  s.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
   document.head.appendChild(s);
 })();
