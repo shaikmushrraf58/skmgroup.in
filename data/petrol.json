@@ -33,7 +33,7 @@
   {"name":"Punjab","id":"pb","price":105.56,"change":0},
   {"name":"Rajasthan","id":"rj","price":113.19,"change":0},
   {"name":"Sikkim","id":"sk","price":110.8,"change":0},
-  {"name":"Tamil Nadu","id":"tn","price":107.78,"change":0.02},
+  {"name":"Tamil Nadu","id":"tn","price":107.76,"change":0},
   {"name":"Telangana","id":"tg","price":116.15,"change":0},
   {"name":"Tripura","id":"tr","price":104.96,"change":0},
   {"name":"Uttar Pradesh","id":"up","price":102.23,"change":0},
