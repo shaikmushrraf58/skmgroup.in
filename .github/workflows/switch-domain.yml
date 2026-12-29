@@ -1,5 +1,6 @@
 name: Switch domain to skmgroup.in
 on:
+  workflow_dispatch:
   push:
     paths:
       - .github/workflows/switch-domain.yml
