@@ -35,6 +35,24 @@
   .btn.red{background:var(--saffron);border-color:var(--saffron)}
   .btn:hover{border-color:var(--saffron)}
   @media (max-width:760px){.about-hero{grid-template-columns:1fr}.about-hero img{order:-1}}
+  .story{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,60px);align-items:center}
+  .story.top{align-items:start}
+  .story img{width:100%;height:auto;border-radius:16px;display:block}
+  .story p,.next p{color:#3a4463;font-size:17px;line-height:1.7;margin:0 0 16px}
+  .story h1{font-size:clamp(44px,6.4vw,84px)}
+  .story p.lead{margin:16px 0}
+  .bike{margin-top:clamp(48px,8vw,90px)}
+  .bike>img{width:100%;height:auto;border-radius:16px;display:block}
+  .cols{columns:2;column-gap:clamp(24px,5vw,60px);margin-top:22px}
+  .cols p{color:#3a4463;font-size:17px;line-height:1.7;margin:0 0 16px;break-inside:avoid}
+  .next{max-width:760px}
+  .signoff{margin:clamp(40px,6vw,64px) 0 clamp(56px,9vw,100px);padding:clamp(26px,5vw,48px);border-radius:16px;background:#0f1b3d;color:#fff;text-align:center}
+  .signoff b{display:block;font-family:var(--cond);font-size:clamp(44px,8vw,80px);line-height:1;letter-spacing:.02em}
+  .signoff .tag{font:600 14px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ffb070;margin:10px 0 18px}
+  .signoff p{margin:0 0 12px;color:#dfe4f2}
+  .signoff q{font-size:19px;font-style:italic;color:#fff}
+  .about-hero h2.big{font-family:var(--cond);font-weight:800;font-size:clamp(50px,9vw,104px);line-height:.88;text-transform:uppercase;margin:10px 0 16px}
+  @media (max-width:760px){.story{grid-template-columns:1fr}.cols{columns:1}}
 </style>
 <script src="/assets/analytics.js" defer></script>
 </head>
@@ -52,10 +70,62 @@
 </nav>
 
 <main class="wrap">
+  <section class="story top">
+    <div>
+      <div class="eyebrow">The Person Behind the Journey</div>
+      <h1>Mushrraf</h1>
+      <p class="lead">Hey! I'm Mushrraf, a motorcycle enthusiast, travel lover and someone who enjoys exploring places beyond the usual roads.</p>
+      <p>For me, travelling is not just about reaching a destination. It's about the journey, the experiences, the unexpected adventures and the memories we create along the way.</p>
+      <p>I've always enjoyed the idea of exploring new places, riding through different landscapes, discovering beautiful roads and experiencing something different from everyday life. Whether it's a long highway ride, a winding mountain road, a peaceful countryside route or an unplanned weekend trip, every journey has something special to offer.</p>
+      <p>I'm not a professional traveller or someone who has everything planned perfectly. I'm just an ordinary person with a passion for motorcycles, travelling and exploring the world one ride at a time.</p>
+      <p>I also love capturing these experiences through photographs and videos, so I can look back at the places I've visited and the moments I've lived.</p>
+      <p>This is my little space to share those journeys, experiences and stories with everyone who loves travelling and motorcycles as much as I do.</p>
+    </div>
+    <img src="/assets/WhatsApp%20Image%202026-12-30%20at%2012.14.13%20PMty-2x.jpg" width="1764" height="1548" alt="Mushrraf in a red and black helmet and glasses, blended with a snowy mountain landscape">
+  </section>
+
+  <section class="bike">
+    <img src="/assets/WhatsApp%20Image%202026-02-25%20at%2012.53.29%20PM.jpeg" width="1600" height="900" loading="lazy" alt="MUSHHA, a white, black and red Hero Xpulse 210, parked on a dirt road beside a misty field">
+    <h2 class="sec">Meet My Riding Partner – MUSHHA</h2>
+    <p class="lead">Every rider has a story, and sometimes, a motorcycle becomes a big part of that story.</p>
+    <div class="cols">
+      <p>Meet MUSHHA – my Hero Xpulse 210, my riding partner and companion on every adventure.</p>
+      <p>MUSHHA is more than just a motorcycle to me. It's the machine that takes me to places I've never been, introduces me to roads I've never travelled and gives me experiences that I will remember for years.</p>
+      <p>What started as riding a motorcycle has slowly turned into a passion for exploring new destinations and going beyond familiar surroundings.</p>
+      <p>So far, MUSHHA and I have travelled 17,000+ kilometres and explored 3 states. From long highway stretches to winding ghat roads, from beautiful landscapes to unexpected stops, every ride has added another chapter to our journey.</p>
+      <p>Of course, not every ride is perfect. There are tiring days, challenging roads, unexpected situations and moments when the journey tests your patience. But that's what makes travelling on two wheels special. You experience everything along the way, not just the destination.</p>
+      <p>And we're nowhere near done!</p>
+      <p>There are more states to explore, more roads to discover, more mountains to ride through and countless stories waiting to be created.</p>
+    </div>
+  </section>
+
+  <h2 class="sec">Our Journey in Numbers</h2>
+  <div class="stats">
+    <div><b>17,000+</b><span>Kilometres travelled</span></div>
+    <div><b>03</b><span>States explored</span></div>
+    <div><b>∞</b><span>Roads to explore</span></div>
+  </div>
+
+  <h2 class="sec">What's Next?</h2>
+  <div class="next">
+    <p>This journey is still growing, and there is so much left to explore.</p>
+    <p>Through MUSHHA, I want to share real riding experiences, motorcycle adventures, road trips, beautiful destinations, travel videos and everything that happens between the starting point and the destination.</p>
+    <p>I'm looking forward to exploring more states, riding through different terrains, discovering hidden places and collecting memories along the way.</p>
+    <p>I don't have a finish line in mind. I just want to keep riding, keep exploring and enjoy wherever the road takes me.</p>
+    <p>Because for me, the best part of travelling isn't reaching the destination. It's everything that happens on the way.</p>
+  </div>
+
+  <div class="signoff">
+    <b>MUSHHA</b>
+    <div class="tag">Ride Beyond. Explore Beyond.</div>
+    <p>17,000+ KM travelled · 3 States explored · Many more adventures ahead.</p>
+    <q>The roads are endless, and our story is just getting started.</q>
+  </div>
+
   <section class="about-hero">
     <div>
       <div class="eyebrow">About us</div>
-      <h1>We ride.<br>We film.<br>We share.</h1>
+      <h2 class="big">We ride.<br>We film.<br>We share.</h2>
       <p class="lead">SKM Group is a moto vlogging crew on a mission to ride India end to end — from the snow passes of Jammu &amp; Kashmir to the sea at Kanniyakumari — and bring every road, town and chai stop back to you on camera.</p>
       <div class="stats">
         <div><b>1</b><span>Country</span></div>
