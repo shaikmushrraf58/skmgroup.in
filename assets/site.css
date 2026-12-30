@@ -68,3 +68,33 @@ footer a{color:#fff}
 body{position:relative;overflow-x:clip}
 .wrap{position:relative}
 main.wrap::before{content:"";position:absolute;z-index:-1;right:0;top:24px;width:min(400px,70vw);aspect-ratio:1;background:url(/assets/chakra.svg) center/contain no-repeat;opacity:.06;pointer-events:none}
+
+/* fit every screen, from 280px phones to wide desktops.
+   "main" in front makes these win over each page's own styles */
+main .layout>*,main .plan>*{min-width:0}
+main article{overflow-wrap:break-word}
+main .bar .nm{white-space:normal;line-height:1.25}
+main .calc{align-items:end}
+@media (max-width:900px){main .layout,main .plan{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:641px) and (max-width:900px){.nav ul{gap:12px;flex-wrap:nowrap}.nav ul a{font-size:15px;letter-spacing:.04em;white-space:nowrap}}
+@media (min-width:641px) and (max-width:740px){.logo img{height:40px}.brand b{font-size:22px}.brand small{font-size:10.5px}.nav ul{gap:9px}.nav ul a{font-size:14px;letter-spacing:.02em}}
+@media (min-width:561px) and (max-width:900px){
+  main .finder>:nth-child(3):last-child{grid-column:1/-1}
+  main .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  main .stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:14px}
+  main .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  main article table{font-size:13px}
+  main article th,main article td{padding-left:3px;padding-right:3px;overflow-wrap:normal}
+  main article th{font-size:11px;letter-spacing:.04em}
+}
+@media (max-width:340px){
+  .nav{gap:6px;padding-inline:10px}.logo img{height:34px}.brand b{font-size:19px}.brand small{font-size:9px}
+  main .grid{grid-template-columns:minmax(0,1fr)}
+  main .panel{padding:16px}
+  main article table{display:block;overflow-x:auto;font-size:12px}
+  main .ctl .num{flex-wrap:wrap}main .controls{flex-wrap:wrap}
+  main .bar,main .axis{gap:5px;grid-template-columns:92px minmax(0,1fr) 58px}
+  main .stats{gap:8px}main .stats span,main .stats div{letter-spacing:.06em;font-size:10px}
+}
