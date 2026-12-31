@@ -109,7 +109,7 @@ export const AROUND = [
 // Landscapes: photos for each of the six sections, in page order: [photo, place, state]
 export const LANDSCAPES = {
   mountains: [['padum', 'Zanskar range', 'Himalaya, Ladakh'], ['shinku', 'Shinku La', 'Ladakh'], ['spitiroad', 'Spiti cliff road', 'Himachal Pradesh'], ['kausani', 'Kumaon from Kausani', 'Uttarakhand'], ['agasthya', 'Agasthyamalai', 'Western Ghats']],
-  beaches: [['palolem', 'Palolem', 'Goa'], ['maravanthe', 'Maravanthe', 'Coastal Karnataka'], ['varkala', 'Varkala', 'Kerala'], ['kanyakumari', 'Kanyakumari', 'Tamil Nadu'], ['thotla', 'Thotlakonda', 'Andhra Pradesh']],
+  beaches: [['palolem', 'Palolem', 'Goa'], ['maravanthe', 'Maravanthe', 'Coastal Karnataka'], ['varkala', 'Varkala', 'Kerala'], ['kanyakumari', 'Kanniyakumari', 'Tamil Nadu'], ['thotla', 'Thotlakonda', 'Andhra Pradesh']],
   hills: [['sela', 'Sela Pass', 'Arunachal Pradesh'], ['munnar', 'Munnar', 'Kerala'], ['mawkdok', 'Mawkdok valley', 'Meghalaya'], ['mandal', 'Mandalpatti, Coorg', 'Karnataka'], ['zuluk', 'Zuluk', 'Sikkim']],
   roads: [['valparai', 'Mountain bends', 'Valparai ghat road, Tamil Nadu'], ['gutturu', 'National highway', 'NH 44 near Gutturu, Andhra Pradesh'], ['tadoba', 'Forest track', 'Tadoba, Maharashtra'], ['arichal', 'Coastal highway', 'Road to Arichal Munai, Tamil Nadu'], ['chopta', 'Countryside road', 'Rhododendron season, Chopta, Uttarakhand']],
   forests: [['weisaw', 'Wei Sawdong Falls', 'Meghalaya'], ['agforest', 'Agasthyamalai forest', 'Western Ghats'], ['namdapha', 'Namdapha from the air', 'Arunachal Pradesh'], ['jog', 'Jog Falls', 'Karnataka'], ['indus', 'Indus at Chilling', 'Ladakh']],
