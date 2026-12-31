@@ -23,7 +23,7 @@
   d.setAttribute('aria-labelledby', 'wlTitle');
   d.innerHTML = '<img src="/assets/skm-logo.webp" width="1200" height="670" alt="SKM Group, Riders Kaa Paradise">'
     + '<div class="wl-t"><h2 id="wlTitle">Welcome to SKM Group!</h2>'
-    + '<p>Glad you are here, rider. Come explore every corner of India on two wheels with us.</p>'
+    + '<p>We are glad you are here. Come and explore every corner of India with us on two wheels.</p>'
     + '<button class="wl-go" type="button" autofocus>Start exploring</button></div>'
     + '<button class="wl-x" type="button" aria-label="Close welcome message">&times;</button>';
   document.body.appendChild(d);
