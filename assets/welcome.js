@@ -8,7 +8,7 @@
   st.textContent = '.wl{margin:auto;padding:0;border:0;border-top:6px solid #ff7a1a;border-bottom:6px solid #138808;border-radius:16px;background:#000;color:#fff;'
     + 'width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;text-align:center;font-family:Archivo,system-ui,sans-serif}'
     + '.wl::backdrop{background:rgba(8,12,24,.78)}'
-    + '.wl img{display:block;width:auto;max-width:100%;height:auto;max-height:min(52vh,calc(100dvh - 240px));margin:0 auto}'
+    + '.wl img{display:block;width:auto;max-width:100%;height:auto;max-height:min(52vh,calc(100dvh - 264px));margin:0 auto}'
     + '.wl-t{padding:18px 24px 26px}'
     + '.wl h2{font-size:clamp(24px,5vw,32px);line-height:1.2;font-weight:800;color:#fff;margin:0}'
     + '.wl p{font-size:17px;line-height:1.5;color:#fff;margin:8px auto 18px;max-width:36ch}'
